@@ -1,0 +1,62 @@
+body {
+    font-family: Roboto, sans-serif;
+}
+
+.navbar {
+    background-color: #d8b0a0;
+}
+
+#cabecalho .nav .nav-link.active {
+    background-color: #fff;
+    color: #d8b0a0;
+}
+
+#cabecalho .nav .nav-link,
+.navbar-brand,
+.navbar-brand:hover,
+.nav-cardapio .nav-link.active:hover {
+    color: #fff;
+}
+
+.navbar-toggler {
+    background-color: #d8b0a0;
+}
+
+.section-title {
+    font-family: "Style Script", cursive;
+    font-weight: 400;
+    font-size: 45px;
+    font-style: normal; 
+}
+
+#servicos,
+#orcamento {
+    background-color: #f3ece9;
+}
+
+.text-colored {
+    color: #b28461;
+}
+
+.nav-equipe .nav-link.active {
+    background-color: #d8b0a0;
+    color: #fff;
+}
+
+#orcamento button {
+    background-color: #b28461;
+    color: #fff;
+}
+
+.nav-equipe .nav-link:hover {
+    color: #d8b0a0;
+}
+
+.social-links li {
+    list-style: none;
+    display: inline;
+}
+
+.social-links a {
+    text-decoration: none;
+}
