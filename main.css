@@ -38,7 +38,8 @@ body {
     color: #b28461;
 }
 
-.nav-equipe .nav-link.active {
+.nav-equipe .nav-link.active,
+.nav-equipe .nav-link.active:hover {
     background-color: #d8b0a0;
     color: #fff;
 }
@@ -49,7 +50,7 @@ body {
 }
 
 .nav-equipe .nav-link:hover {
-    color: #d8b0a0;
+    color: #b28461;
 }
 
 .social-links li {
